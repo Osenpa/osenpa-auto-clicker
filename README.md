@@ -4,7 +4,7 @@
 
 Osenpa Auto Clicker is a free auto clicker and macro recorder for Windows 10 and 11. Set it to click a point at a fixed interval, or record a task with your mouse and keyboard and play it back.
 
-[Get Osenpa Auto Clicker from Microsoft Store](https://apps.microsoft.com/detail/9MZ605RFLM1V?cid=github-autoclicker) | [Product page](https://osenpa.com/osenpa-auto-clicker) | [How to use an auto clicker](https://osenpa.com/guides/how-to-use-auto-clicker-windows)
+[Get Osenpa Auto Clicker from the Microsoft Store](https://apps.microsoft.com/detail/9MZ605RFLM1V?cid=github-autoclicker) | [Product page](https://osenpa.com/osenpa-auto-clicker) | [How to use an auto clicker](https://osenpa.com/guides/how-to-use-auto-clicker-windows)
 
 ![Quick Click set to click a chosen point 12 times, 250 milliseconds apart](images/quick-click.png)
 
@@ -50,7 +50,7 @@ That is up to the game. Many online games forbid automation, so read their rules
 
 ### What does it send over the internet?
 
-Your recordings, screenshots and profiles stay on your PC. The app checks for updates, loads the public list of supporters and checks a Pro license through Microsoft Store. Counter Reader downloads its recognition files when you set it up. Every connection is listed under [network and data](https://osenpa.com/network-and-data).
+Your recordings, screenshots and profiles stay on your PC. The app checks for updates, loads the public list of supporters and checks a Pro license through the Microsoft Store. Counter Reader downloads its recognition files when you set it up. Every connection is listed under [network and data](https://osenpa.com/network-and-data).
 
 ## Requirements
 
@@ -66,6 +66,6 @@ An x64 PC with Windows 10 version 2004 or later, or Windows 11. The interface is
 
 If a shortcut does nothing, start with this guide: [fix an auto clicker hotkey](https://osenpa.com/guides/auto-clicker-hotkey-not-working-windows). New versions are described in the [release notes](https://osenpa.com/releases).
 
-The app is closed-source and comes from Microsoft Store. This repository is for its description and your reports.
+The app is closed-source and comes from the Microsoft Store. This repository is for its description and your reports.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
