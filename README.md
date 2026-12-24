@@ -1,0 +1,73 @@
+<img src="images/icon.png" width="96" height="96" alt="Osenpa Auto Clicker icon">
+
+# Osenpa Auto Clicker
+
+Osenpa Auto Clicker is a free auto clicker and macro recorder for Windows 10 and 11. Set it to click a point at a fixed interval, or record a task with your mouse and keyboard and play it back.
+
+[Get Osenpa Auto Clicker from Microsoft Store](https://apps.microsoft.com/detail/9MZ605RFLM1V?cid=github-autoclicker) | [Product page](https://osenpa.com/osenpa-auto-clicker) | [How to use an auto clicker](https://osenpa.com/guides/how-to-use-auto-clicker-windows)
+
+![Quick Click set to click a chosen point 12 times, 250 milliseconds apart](images/quick-click.png)
+
+The app is free and closed-source. This repository has its description and screenshots, and you can report problems here. Installation goes through Microsoft Store.
+
+## Repeat a click
+
+Quick Click needs three decisions: where to click, how long to wait between clicks and when to stop. You can stop after a set number of clicks or keep going until you press the shortcut. The interval goes down to 1 millisecond, though the real speed depends on your PC and on the program that receives the clicks.
+
+`Ctrl+Shift+F` starts and stops a run. `F12` stops everything.
+
+## Record a task and edit it
+
+Press record, do the task once and stop. Osenpa Auto Clicker turns what you did into a list of steps. You can then move a click, shorten a wait, change the typed text or delete a step, without recording again. Save the result as a profile and export it if you want to run it on another PC.
+
+<p>
+<img src="images/steps.png" width="49%" alt="A list of four steps: mouse click, wait, type text, press a key">
+<img src="images/type-text.png" width="49%" alt="A step that types a sentence into another program">
+</p>
+
+## Wait for something on the screen
+
+A step can look for an image or a color and continue when it appears. Give it a small picture of a button, choose the part of the screen to watch, and the next step runs when the button shows up. This is useful when a program takes a different amount of time on every run.
+
+<p>
+<img src="images/image-detection.png" width="49%" alt="Image Detection with a check mark as the image to find">
+<img src="images/color-detection.png" width="49%" alt="Color Detection with a green color selected">
+</p>
+
+## Free and Pro
+
+Clicking, recording, editing, profiles and one image or color detection step are free. Pro is an optional one-time purchase for longer automations: schedules, several detection steps, a different path when an image is not found, variables and step groups. Pro also has two beta features, Counter Reader for numbers on the screen and Audio Trigger for sounds. Each Pro feature can be tried once for free.
+
+## Questions
+
+### Can it click in a window that is in the background?
+
+No. The clicks go to the visible desktop, so the window you automate has to stay in view. Only one automation can run at a time.
+
+### Can it run while the PC is locked?
+
+No. It stops sending clicks and key presses while Windows is locked. It also cannot control the Windows permission prompt.
+
+### Do schedules need the app to be open?
+
+Yes. Keep the app running and the PC awake.
+
+### May I use it in an online game?
+
+That is up to the game. Many online games forbid automation, so read their rules first. Osenpa Auto Clicker is meant for repetitive work on your own PC.
+
+### What does it send over the internet?
+
+Your recordings, screenshots and profiles stay on your PC. The app checks for updates, loads the public list of supporters and checks a Pro license through Microsoft Store. Counter Reader downloads its recognition files when you set it up. Every connection is listed under [network and data](https://osenpa.com/network-and-data).
+
+## Requirements
+
+An x64 PC with Windows 10 version 2004 or later, or Windows 11. The interface is available in 12 languages. There is no Mac version.
+
+## Help and bug reports
+
+[Open an issue](https://github.com/Osenpa/osenpa-auto-clicker/issues) or write to support@osenpa.com. It helps to know the app version, the steps you ran and what happened instead. An exported profile is a good attachment if it contains nothing private.
+
+If a shortcut does nothing, start with this guide: [fix an auto clicker hotkey](https://osenpa.com/guides/auto-clicker-hotkey-not-working-windows). New versions are described in the [release notes](https://osenpa.com/releases).
+
+Publisher: [Osenpa](https://osenpa.com). All rights reserved.
