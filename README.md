@@ -8,6 +8,8 @@ Osenpa Auto Clicker is a free auto clicker and macro recorder for Windows 10 and
 
 ![Quick Click set to click a chosen point 12 times, 250 milliseconds apart](images/quick-click.png)
 
+Video: [Auto Clicker That Waits for a Button to Appear](https://www.youtube.com/watch?v=qyHw8OElw-o) (30 seconds)
+
 ## Repeat a click
 
 Quick Click needs three decisions: where to click, how long to wait between clicks and when to stop. You can stop after a set number of clicks or keep going until you press the shortcut. The interval goes down to 1 millisecond, though the real speed depends on your PC and on the program that receives the clicks.
