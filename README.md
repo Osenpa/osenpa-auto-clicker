@@ -60,7 +60,7 @@ An x64 PC with Windows 10 version 2004 or later, or Windows 11. The interface is
 
 ## Reviews
 
-[Neat Net Tricks](https://www.neatnettricks.com/osenpa-auto-clicker-review/) reviewed Osenpa Auto Clicker in November 2026. There is also a [Softpedia review](https://www.softpedia.com/get/Desktop-Enhancements/Osenpa-Auto-Clicker.shtml).
+[Neat Net Tricks](https://www.neatnettricks.com/osenpa-auto-clicker-review/) reviewed Osenpa Auto Clicker in November 2026. There is also a [Softpedia review](https://www.softpedia.com/get/Desktop-Enhancements/Osenpa-Auto-Clicker.shtml). The Japanese software site [Mado no Mori](https://forest.watch.impress.co.jp/docs/digest/2146532.html) listed it in its news on 7 October 2026.
 
 ## Help and bug reports
 
