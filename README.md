@@ -12,9 +12,9 @@ Video: [Auto Clicker That Waits for a Button to Appear](https://www.youtube.com/
 
 ## Repeat a click
 
-Quick Click needs three decisions: where to click, how long to wait between clicks and when to stop. You can stop after a set number of clicks or keep going until you press the shortcut. The interval goes down to 1 millisecond, though the real speed depends on your PC and on the program that receives the clicks.
+Quick Click needs three decisions: where to click, how long to wait between clicks and when to stop. You can stop after a set number of clicks or keep going until you press the shortcut. The interval goes down to 1 millisecond. At that setting the app can reach about 1,000 clicks per second, but the real speed depends on your PC and on the program that receives the clicks.
 
-`Ctrl+Shift+F` starts and stops a run. `F12` stops everything.
+`Ctrl+Shift+F` starts and stops a run. A quick tap on `F12` stops everything, even when the app is minimized or behind another window.
 
 ## Record a task and edit it
 
@@ -30,7 +30,7 @@ A step can look for an image or a color and continue when it appears. Give it a 
 
 ## Free and Pro
 
-Clicking, recording, editing, profiles and one image or color detection step are free. Pro is an optional one-time purchase for longer automations: schedules, several detection steps, a different path when an image is not found, variables and step groups. Some Pro features are still in beta, among them Counter Reader for numbers on the screen and Audio Trigger for sounds. Each Pro feature can be tried once for free.
+Clicking, recording, editing, profiles and one image or color detection step are free. Pro is an optional one-time purchase for longer automations: schedules, several detection steps, a different path when an image is not found, variables and step groups. Pro also includes Counter Reader, which reads a number on the screen, and Audio Trigger, which reacts to a sound and is still in beta. Each Pro feature can be tried once for free.
 
 ## Questions
 
@@ -52,7 +52,7 @@ That is up to the game. Many online games forbid automation, so read their rules
 
 ### What does it send over the internet?
 
-Your recordings, screenshots and profiles stay on your PC. The app checks for updates, loads the public list of supporters and checks a Pro license through the Microsoft Store. Counter Reader downloads its recognition files when you set it up. Every connection is listed under [network and data](https://osenpa.com/network-and-data).
+Your recordings, screenshots and profiles stay on your PC. The app checks for updates, loads the public list of supporters and checks a Pro license through the Microsoft Store. Pro is also available when you open the app without an internet connection. Counter Reader downloads its recognition files when you set it up. Every connection is listed under [network and data](https://osenpa.com/network-and-data).
 
 ## Requirements
 
@@ -60,7 +60,7 @@ An x64 PC with Windows 10 version 2004 or later, or Windows 11. The interface is
 
 ## Reviews
 
-[Neat Net Tricks](https://www.neatnettricks.com/osenpa-auto-clicker-review/) reviewed Osenpa Auto Clicker in November 2026. There is also a [Softpedia review](https://www.softpedia.com/get/Desktop-Enhancements/Osenpa-Auto-Clicker.shtml). The Japanese software site [Mado no Mori](https://forest.watch.impress.co.jp/docs/digest/2146532.html) listed it in its news on 7 October 2026.
+[Neat Net Tricks](https://www.neatnettricks.com/osenpa-auto-clicker-review/) tested Osenpa Auto Clicker in December 2026 and recommends it. There is also a [Softpedia review](https://www.softpedia.com/get/Desktop-Enhancements/Osenpa-Auto-Clicker.shtml). The Japanese software site [Mado no Mori](https://forest.watch.impress.co.jp/docs/digest/2146532.html) listed it in its news on 7 October 2026.
 
 ## Help and bug reports
 
