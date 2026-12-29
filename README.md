@@ -70,4 +70,6 @@ If a shortcut does nothing, start with this guide: [fix an auto clicker hotkey](
 
 The app is closed-source and comes from the Microsoft Store. This repository is for its description and your reports.
 
+Also by Osenpa: [Osenpa Clipboard Manager](https://github.com/Osenpa/osenpa-clipboard-manager) finds texts you copied earlier. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
